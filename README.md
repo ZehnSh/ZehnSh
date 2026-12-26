@@ -1,10 +1,12 @@
-- 👋 Hi, I’m @ZehnSh
-- 👀 I’m interested in App Development 
-- 🌱 I’m currently learning Flutter
-- 💞️ I’m looking to collaborate on a startup project
-- 📫 How to reach me ...
+Senior blockchain engineer. Solidity and Node.js backend, 4+ years in production.
 
-<!---
-ZehnSh/ZehnSh is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+- Contracts: ERC-20/721/1155, vesting, staking, NFT marketplaces, UUPS upgrades, signature-based trading
+- Backend: TypeScript, NestJS, PostgreSQL, The Graph, AWS
+- Chains: Ethereum, Polygon, BSC, Base
+
+Start here:
+
+- [x402-agent-payments](https://github.com/ZehnSh/x402-agent-payments): USDC payments for AI agents, 27 tests
+- [ShipfinexAssignment](https://github.com/ZehnSh/ShipfinexAssignment): tokenized assets with yield payouts and a secondary market, 122 tests
+
+Contact: [linkedin.com/in/jenith-sharma](https://www.linkedin.com/in/jenith-sharma)
